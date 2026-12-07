@@ -24,4 +24,4 @@
 
 ## 5. Kết quả Git và GitHub
 - Repository: BaiTapLinux_GitHub
-- Đường dẫn GitHub: https://github.com/ductoan2006157/BaiTapLinux_GitHub_luong
+- Đường dẫn GitHub: https://github.com/ductoan2006157/BaiTapLinux_GitHub_NhanVien
